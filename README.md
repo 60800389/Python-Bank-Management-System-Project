@@ -1,0 +1,1 @@
+A Python-based Bank Management System that provides basic banking operations, including account creation, account management, deposits, withdrawals, balance inquiries, and transaction handling. Developed to demonstrate Python programming concepts and practical problem-solving skills.
